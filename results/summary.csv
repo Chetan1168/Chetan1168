@@ -1,0 +1,9 @@
+metric,value
+trade_count,19
+equity,100230.34
+pnl,230.34
+max_drawdown_pct,0.33
+max_profit,398.0
+max_loss,-118.32
+peak_equity,100418.41
+stop_loss_hits,9
